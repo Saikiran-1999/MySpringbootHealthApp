@@ -13,5 +13,10 @@ public class HealthController {
         return "Hello from Springboot App";
     }
 
+     @GetMapping("/healthProgram")
+    public String healthProgram(){
+        return "Hello from Health App";
+    }
+
 
 }
